@@ -1,7 +1,7 @@
-const config = {
+/** @type {import('postcss').ProcessOptions} */
+module.exports = {
   plugins: {
-    "@tailwindcss/postcss": {},
+    tailwindcss: {},
+    autoprefixer: {},
   },
 };
-
-export default config;
